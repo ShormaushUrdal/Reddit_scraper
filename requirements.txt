@@ -1,0 +1,5 @@
+praw
+yt-dlp
+ffmpeg-python
+pydantic-settings
+python-dotenv
